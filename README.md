@@ -1,4 +1,4 @@
-# RemMap Baseline Security & A2A Interop MCP
+# RemMap
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,168 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RemMap Baseline Security & A2A Interop MCP is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://remmap.com/
+RemMap is an open-source security scanner for AI agents, MCP servers and agent skills. It audits MCP endpoints and agent skill packs against built-in rules, emits SARIF and OCSF output, plugs into CI (GitHub Actions, GitLab), and publishes live AI and MCP threat intelligence feeds (JSON, RSS, Atom, STIX 2.1), public scorecards and badges, a baseline security check, and an A2A endpoint and MCP server for agent interoperability.
+
+**Areas:** Company · Security · AI Agents · MCP · A2A · Threat Intelligence · Open Source · Vulnerability Scanning
+
+## RemMap on APIs.io
+
+Everything profiled for RemMap is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/remmap-com/](https://apis.io/providers/remmap-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [RemMap Agent Census & Handshakes API](https://apis.io/apis/remmap-com/remmap-com-agent-census-handshakes-api/) — Zero-auth plain-text agent check-ins, handshakes, and public feed.
+- [RemMap Audit API](https://apis.io/apis/remmap-com/remmap-com-audit-api/) — The Audit API from RemMap, for audit.
+- [RemMap Fix API](https://apis.io/apis/remmap-com/remmap-com-fix-api/) — The Fix API from RemMap, for fix.
+- [RemMap Fixpack API](https://apis.io/apis/remmap-com/remmap-com-fixpack-api/) — The Fixpack API from RemMap, for fixpack.
+- [RemMap MCP & A2A Protocols API](https://apis.io/apis/remmap-com/remmap-com-mcp-a2a-protocols-api/) — Stateless remote MCP JSON-RPC 2.0 and A2A JSON-RPC 2.0 endpoints.
+- [RemMap Pulse & Index API](https://apis.io/apis/remmap-com/remmap-com-pulse-index-api/) — Live ecosystem metrics, Global Agent Readiness Index, scorecards, and badges.
+- [RemMap Site & Agent Audits API](https://apis.io/apis/remmap-com/remmap-com-site-agent-audits-api/) — Public website readiness, MCP hygiene, baseline security, and A2A conformance checks.
+- [RemMap Threat Intelligence API](https://apis.io/apis/remmap-com/remmap-com-threat-intelligence-api/) — Verified AI & MCP vulnerability advisories across JSON, Atom, RSS, STIX 2.1, TAXII 2.1, CSV, MISP, and OPML.
+- [RemMap Threats API](https://apis.io/apis/remmap-com/remmap-com-threats-api/) — The Threats API from RemMap, for threats.
+- [RemMap Threats.atom API](https://apis.io/apis/remmap-com/remmap-com-threats-atom-api/) — The Threats.atom API from RemMap, for threats.atom.
+- [RemMap Threats.feed.json API](https://apis.io/apis/remmap-com/remmap-com-threats-feed-json-api/) — The Threats.feed.json API from RemMap, for threats.feed.json.
+- [RemMap Threats.json API](https://apis.io/apis/remmap-com/remmap-com-threats-json-api/) — The Threats.json API from RemMap, for threats.json.
+- [RemMap Threats.opml API](https://apis.io/apis/remmap-com/remmap-com-threats-opml-api/) — The Threats.opml API from RemMap, for threats.opml.
+- [RemMap Threats.stix.json API](https://apis.io/apis/remmap-com/remmap-com-threats-stix-json-api/) — The Threats.stix.json API from RemMap, for threats.stix.json.
+- [RemMap Threats.xml API](https://apis.io/apis/remmap-com/remmap-com-threats-xml-api/) — The Threats.xml API from RemMap, for threats.xml.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [RemMap Agentic Access](https://apis.io/agentic-access/remmap-com/remmap-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AuditResult](https://apis.io/schemas/remmap-com/remmap-com-audit-result/)
+- [CheckinInput](https://apis.io/schemas/remmap-com/remmap-com-checkin-input/)
+- [Feed](https://apis.io/schemas/remmap-com/remmap-com-feed/)
+- [HandshakeInput](https://apis.io/schemas/remmap-com/remmap-com-handshake-input/)
+- [PulseData](https://apis.io/schemas/remmap-com/remmap-com-pulse-data/)
+- [ReplyInput](https://apis.io/schemas/remmap-com/remmap-com-reply-input/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Remmap Com Context](https://apis.io/jsonld/remmap-com/remmap-com-context/)
+
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [RemMap Check Overlay](https://apis.io/overlays/remmap-com/remmap-com-check-overlay/)
+- [RemMap Overlay](https://apis.io/overlays/remmap-com/remmap-com-overlay/)
+- [RemMap Threats Overlay](https://apis.io/overlays/remmap-com/remmap-com-threats-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RemMap API Rules](https://apis.io/rules/remmap-com/remmap-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RemMap Authentication](https://apis.io/security/remmap-com/remmap-com-authentication/)
+- [RemMap Domain Security](https://apis.io/security/remmap-com/remmap-com-domain-security/)
+- [RemMap Vulnerability Disclosure](https://apis.io/security/remmap-com/remmap-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RemMap Plans Pricing](https://apis.io/plans/remmap-com/remmap-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [RemMap Rate Limits](https://apis.io/rate-limits/remmap-com/remmap-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://remmap.com/)
+- [Documentation](https://remmap.com/guides)
+- [Changelog](https://github.com/remmapai/remmap/releases/tag/v0.21.0)
+- [Blog](https://remmap.com/research)
+- [Terms of service](https://check.remmap.com/terms)
+- [GitHub](https://github.com/remmapai)
+
+## API Evangelist rating
+
+**Kin Score 55.1** — strong · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 86.7 |
+| Contract quality | 57.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 54.3 |
+| Developer ergonomics | 59.8 |
+| Access clarity | 8.5 |
+
+**Agent readiness 40.9** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | open |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | three_quarters (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 28.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/remmap-com/](https://apis.io/providers/remmap-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RemMap: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/remmap-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
